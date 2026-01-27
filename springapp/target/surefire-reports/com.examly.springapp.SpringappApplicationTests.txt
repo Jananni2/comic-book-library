@@ -1,61 +1,15 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 80, Failures: 37, Errors: 0, Skipped: 0, Time elapsed: 3.409 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day8_test_BookCategoryService_File_Exists  Time elapsed: 0.004 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_BookCategoryService_File_Exists(SpringappApplicationTests.java:686)
+Tests run: 80, Failures: 25, Errors: 0, Skipped: 0, Time elapsed: 3.574 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day6_testGetCategoryById_StatusNotFound  Time elapsed: 0.034 s  <<< FAILURE!
+java.lang.AssertionError: 
+Response content
+Expected: a string containing "Book category not found"
+     but: was ""
+	at com.examly.springapp.SpringappApplicationTests.Day6_testGetCategoryById_StatusNotFound(SpringappApplicationTests.java:473)
 
-com.examly.springapp.SpringappApplicationTests.Day8_test_BookService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_BookService_File_Exists(SpringappApplicationTests.java:693)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_MemberService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_MemberService_File_Exists(SpringappApplicationTests.java:699)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_BorrowService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_BorrowService_File_Exists(SpringappApplicationTests.java:706)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_FineService_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_FineService_File_Exists(SpringappApplicationTests.java:713)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_BookCategoryServiceImpl_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_BookCategoryServiceImpl_File_Exists(SpringappApplicationTests.java:719)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_BookServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_BookServiceImpl_File_Exists(SpringappApplicationTests.java:726)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_MemberServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_MemberServiceImpl_File_Exists(SpringappApplicationTests.java:733)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_BorrowServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_BorrowServiceImpl_File_Exists(SpringappApplicationTests.java:740)
-
-com.examly.springapp.SpringappApplicationTests.Day8_test_FineServiceImpl_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
-org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
-	at com.examly.springapp.SpringappApplicationTests.Day8_test_FineServiceImpl_File_Exists(SpringappApplicationTests.java:746)
-
-com.examly.springapp.SpringappApplicationTests.Day8_testGetAllBookCategories  Time elapsed: 0.003 s  <<< FAILURE!
-java.lang.AssertionError: Status expected:<200> but was:<204>
-	at com.examly.springapp.SpringappApplicationTests.Day8_testGetAllBookCategories(SpringappApplicationTests.java:769)
-
-com.examly.springapp.SpringappApplicationTests.Day8_testGetBookCategoryById  Time elapsed: 0.003 s  <<< FAILURE!
-java.lang.AssertionError: Status expected:<200> but was:<404>
-	at com.examly.springapp.SpringappApplicationTests.Day8_testGetBookCategoryById(SpringappApplicationTests.java:781)
-
-com.examly.springapp.SpringappApplicationTests.Day8_testUpdateBookCategory  Time elapsed: 0.003 s  <<< FAILURE!
-java.lang.AssertionError: No value at JSON path "$.categoryName"
-	at com.examly.springapp.SpringappApplicationTests.Day8_testUpdateBookCategory(SpringappApplicationTests.java:797)
-Caused by: com.jayway.jsonpath.PathNotFoundException: Expected to find an object with property ['categoryName'] in path $ but found 'java.lang.String'. This is not a json object according to the JsonProvider: 'com.jayway.jsonpath.spi.json.JsonSmartJsonProvider'.
-
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_PageNumberApplied(SpringappApplicationTests.java:808)
 
@@ -71,11 +25,11 @@ com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayE
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_ContentArrayExists(SpringappApplicationTests.java:841)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists  Time elapsed: 0.016 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalElementsExists(SpringappApplicationTests.java:852)
 
-com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day9_testPagination_TotalPagesExists(SpringappApplicationTests.java:863)
 
@@ -83,24 +37,24 @@ com.examly.springapp.SpringappApplicationTests.Day10_testAddBook  Time elapsed: 
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddBook(SpringappApplicationTests.java:877)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetAllBooks  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllBooks  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllBooks(SpringappApplicationTests.java:888)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetBookById  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetBookById  Time elapsed: 0.004 s  <<< FAILURE!
 java.lang.AssertionError: No value at JSON path "$.title"
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetBookById(SpringappApplicationTests.java:901)
 Caused by: com.jayway.jsonpath.PathNotFoundException: Expected to find an object with property ['title'] in path $ but found 'java.lang.String'. This is not a json object according to the JsonProvider: 'com.jayway.jsonpath.spi.json.JsonSmartJsonProvider'.
 
-com.examly.springapp.SpringappApplicationTests.Day10_testUpdateBook  Time elapsed: 0.005 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateBook  Time elapsed: 0.003 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<405>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateBook(SpringappApplicationTests.java:916)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testAddMember  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testAddMember  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<201> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testAddMember(SpringappApplicationTests.java:933)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testGetAllMembers  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllMembers  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllMembers(SpringappApplicationTests.java:947)
 
@@ -108,7 +62,7 @@ com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById  Time ela
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById(SpringappApplicationTests.java:958)
 
-com.examly.springapp.SpringappApplicationTests.Day10_testUpdateMember  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateMember  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateMember(SpringappApplicationTests.java:975)
 
@@ -128,7 +82,7 @@ com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByPhone_NotFou
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByPhone_NotFound(SpringappApplicationTests.java:1025)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle  Time elapsed: 0.002 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle(SpringappApplicationTests.java:1037)
 
@@ -136,11 +90,11 @@ com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle_NotFound
 java.lang.AssertionError: Response content expected:<No book found with title: Unknown Book> but was:<>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle_NotFound(SpringappApplicationTests.java:1049)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists(SpringappApplicationTests.java:1056)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists  Time elapsed: 0.001 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_test_GloabalEception_File_Exists(SpringappApplicationTests.java:1064)
 
