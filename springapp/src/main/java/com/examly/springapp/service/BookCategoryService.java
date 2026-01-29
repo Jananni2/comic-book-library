@@ -4,6 +4,9 @@ import java.util.List;
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -36,6 +39,11 @@ public class BookCategoryService  {
 
     public void deleteBookCategory(Long id){
         bookCategoryRepo.deleteById(id);
+    }
+
+    public Page<BookCategory> getBookCategoryWithPagination(int page,int size){
+        Pageable pageable = PageRequest.of(page,size);
+        return bookCategoryRepo.findAll(pageable);
     }
 
 }
