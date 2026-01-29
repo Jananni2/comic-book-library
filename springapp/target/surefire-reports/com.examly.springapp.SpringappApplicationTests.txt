@@ -1,36 +1,32 @@
 -------------------------------------------------------------------------------
 Test set: com.examly.springapp.SpringappApplicationTests
 -------------------------------------------------------------------------------
-Tests run: 80, Failures: 11, Errors: 0, Skipped: 0, Time elapsed: 3.736 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
-com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById  Time elapsed: 0.006 s  <<< FAILURE!
-java.lang.AssertionError: Status expected:<200> but was:<405>
-	at com.examly.springapp.SpringappApplicationTests.Day10_testGetMemberById(SpringappApplicationTests.java:958)
-
-com.examly.springapp.SpringappApplicationTests.Day11_testGetMembersByPhone  Time elapsed: 0.005 s  <<< FAILURE!
+Tests run: 80, Failures: 10, Errors: 0, Skipped: 0, Time elapsed: 5.336 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day11_testGetMembersByPhone  Time elapsed: 0.009 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day11_testGetMembersByPhone(SpringappApplicationTests.java:989)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetBooksByCategoryName  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetBooksByCategoryName  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetBooksByCategoryName(SpringappApplicationTests.java:1001)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByEmail  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByEmail  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByEmail(SpringappApplicationTests.java:1014)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByPhone_NotFound  Time elapsed: 0.003 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByPhone_NotFound  Time elapsed: 0.006 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<204> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetMemberByPhone_NotFound(SpringappApplicationTests.java:1025)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Status expected:<200> but was:<404>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle(SpringappApplicationTests.java:1037)
 
-com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle_NotFound  Time elapsed: 0.004 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle_NotFound  Time elapsed: 0.005 s  <<< FAILURE!
 java.lang.AssertionError: Response content expected:<No book found with title: Unknown Book> but was:<>
 	at com.examly.springapp.SpringappApplicationTests.Day12_testGetBookByTitle_NotFound(SpringappApplicationTests.java:1049)
 
-com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists  Time elapsed: 0.003 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day13_test_execption_Directory_Exists(SpringappApplicationTests.java:1056)
 
@@ -42,7 +38,7 @@ com.examly.springapp.SpringappApplicationTests.Day14_test_configuartion_Director
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day14_test_configuartion_Directory_Exists(SpringappApplicationTests.java:1071)
 
-com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.001 s  <<< FAILURE!
+com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.002 s  <<< FAILURE!
 org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
 	at com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists(SpringappApplicationTests.java:1078)
 
