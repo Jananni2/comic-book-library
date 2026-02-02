@@ -10,6 +10,8 @@ import com.examly.springapp.model.Book;
 import com.examly.springapp.model.Member;
 import com.examly.springapp.repository.MemberRepo;
 
+import jakarta.persistence.EntityNotFoundException;
+
 @Service
 public class MemberService {
     @Autowired
@@ -27,8 +29,17 @@ public class MemberService {
       return memberRepo.findById(id);
      }
 
+     public List<Member> getMemberByPhone(String phone){
+      return memberRepo.findByPhone(phone);
+     }
+
    public Member updateMember(Long id,Member member){
     member.setMemberId(id);
         return memberRepo.save(member);
      }
+     public List<Member> getMemberByEmail(String email){
+      return memberRepo.findByEmail(email);
+     }
+     
+
 }

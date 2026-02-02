@@ -47,10 +47,25 @@ public class MemberController {
           }
           return new ResponseEntity<>(member.get(),HttpStatus.OK);
      } 
+     @GetMapping("/phone/{phone}")
+     public ResponseEntity<?> getMemberByPhone(@PathVariable String phone){
+        List<Member> members = memberService.getMemberByPhone(phone);
+         if(members.isEmpty()){
+            String msg = "No member found with phone: " + phone;
+            return ResponseEntity.status(HttpStatus.NO_CONTENT).body(msg);
+         }
+        return ResponseEntity.ok(members);
+     }
 
 @PutMapping("/{id}")
      public ResponseEntity<?> updateMember(@PathVariable Long id,@RequestBody Member member){
          Member list = memberService.updateMember(id,member);
      return new ResponseEntity<>(list,HttpStatus.OK);
     }
+    @GetMapping("/email/{email}")
+    public ResponseEntity<?> getMembersByEmail(@PathVariable String email){
+        List<Member> member = memberService.getMemberByEmail(email);
+        return new ResponseEntity<>(member,HttpStatus.OK);
+    }
+    
 }

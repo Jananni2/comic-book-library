@@ -16,6 +16,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.examly.springapp.model.Book;
 import com.examly.springapp.model.BookCategory;
+import com.examly.springapp.model.Member;
 import com.examly.springapp.service.BookService;
 
 @RestController
@@ -45,10 +46,27 @@ public class BookController {
           }
           return new ResponseEntity<>(book.get(),HttpStatus.OK);
      } 
-
+       
+     @GetMapping("/category/{bookCategory}")
+     public ResponseEntity<?> getBooksByCategoryName(@PathVariable String bookCategory){
+        List<Book> Books = bookService.getBooksByCategoryName(bookCategory);
+        return new ResponseEntity<>(Books,HttpStatus.OK);
+     }
+     
      @PutMapping("/{id}")
      public ResponseEntity<?> updateBook(@PathVariable Long id,@RequestBody Book book){
          Book list = bookService.updateBook(id,book);
      return new ResponseEntity<>(list,HttpStatus.OK);
     }
+
+    @GetMapping("/title/{title}")
+    public ResponseEntity<?> getBookByTitle(@PathVariable String title){
+        String msg = "No book found with title: " + title;
+        List<Book> list = bookService.findBookByTitle(title) ;
+        if(list.isEmpty()){
+            return ResponseEntity.status(HttpStatus.NOT_FOUND).body(msg);
+        }
+        return ResponseEntity.ok(list);
+    }
+
 }
