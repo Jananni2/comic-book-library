@@ -15,8 +15,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.examly.springapp.model.Book;
-import com.examly.springapp.model.BookCategory;
-import com.examly.springapp.model.Member;
+ 
 import com.examly.springapp.service.BookService;
 
 @RestController

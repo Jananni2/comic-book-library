@@ -5,12 +5,10 @@ import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
-
-import com.examly.springapp.model.Book;
+ 
 import com.examly.springapp.model.Member;
 import com.examly.springapp.repository.MemberRepo;
-
-import jakarta.persistence.EntityNotFoundException;
+ 
 
 @Service
 public class MemberService {
