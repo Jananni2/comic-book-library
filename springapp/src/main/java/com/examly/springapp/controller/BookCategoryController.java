@@ -69,7 +69,7 @@ public class BookCategoryController {
     @GetMapping("/page/{page}/{size}")
     public ResponseEntity<?> pageNumberApplied(@PathVariable int page,@PathVariable int size){
       Page<BookCategory> bookCategoryPages = bookCategoryService.getBookCategoryWithPagination(page,size);
-      return new ResponseEntity<>(bookCategoryPages,HttpStatus.OK);
+      return new ResponseEntity<>(bookCategoryPages,HttpStatus.OK);  
     }
 
     

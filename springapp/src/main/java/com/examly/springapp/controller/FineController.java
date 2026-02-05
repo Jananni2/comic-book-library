@@ -25,14 +25,13 @@ public class FineController {
         return new ResponseEntity<>(saved, HttpStatus.CREATED);
     }
 
-    // get all fines
     @GetMapping
     public ResponseEntity<?> getAllFines() {
         List<Fine> list = fineService.getAllFines();
         return new ResponseEntity<>(list, HttpStatus.OK);
     }
 
-    // get fine by id
+    // get fine by ID
     @GetMapping("/{id}")
     public ResponseEntity<?> getFineById(@PathVariable Long id) {
 
@@ -59,5 +58,6 @@ public class FineController {
 
         fineService.deleteFine(id);
         return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+
     }
 }

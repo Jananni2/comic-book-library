@@ -17,12 +17,13 @@ public class AuthController {
     @Autowired
     private JwtUtil jwtUtil;
 
-    @PostMapping("/login")
+    @PostMapping("/login") 
     public ResponseEntity<?> login(@RequestBody AuthRequest authRequest) {
         if ("admin".equals(authRequest.getUsername()) && "password".equals(authRequest.getPassword())) {
             String token = jwtUtil.generateToken(authRequest.getUsername());
             return ResponseEntity.ok().body("{\"token\":\"" + token + "\"}");
         }
+
         return ResponseEntity.status(401).body("{\"error\":\"Invalid credentials\"}");
     }
 }
